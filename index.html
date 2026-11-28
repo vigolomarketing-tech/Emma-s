@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lencería y ropa interior en Burzaco | Emma's</title>
+<meta name="description" content="Lencería, bikinis y ropa interior en Burzaco. Mirá el catálogo, armá tu pedido y mandalo por WhatsApp. Entregas sin costo en Estación Burzaco.">
+<meta name="theme-color" content="#0b1440">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Emma's · Lencería y ropa interior en Burzaco">
+<meta property="og:description" content="Lencería, bikinis y más. Armá tu pedido y mandalo por WhatsApp. Entregas sin costo en Estación Burzaco.">
+<meta property="og:image" content="https://vigolomarketing-tech.github.io/Emma-s/img/og.webp">
+<meta property="og:url" content="https://vigolomarketing-tech.github.io/Emma-s/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Emma's","description":"Tienda de lencería y ropa interior","url":"https://vigolomarketing-tech.github.io/Emma-s/","telephone":"+5491171820026","image":"https://vigolomarketing-tech.github.io/Emma-s/img/og.webp","address":{"@type":"PostalAddress","addressLocality":"Burzaco","addressRegion":"Buenos Aires","addressCountry":"AR"},"sameAs":["https://instagram.com/emmaintimos_"]}
+</script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio" aria-label="Emma's, ir al inicio"><img src="img/logo.webp" width="46" height="46" alt="Logo de Emma's"></a>
+  <nav class="nav" id="nav" aria-label="Principal">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#como">Cómo comprar</a>
+    <a href="#envios">Envíos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <button class="cart-btn" id="openCart" aria-label="Abrir mi pedido">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    <span class="badge" id="cartCount" hidden>0</span>
+  </button>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="hero-copy">
+      <p class="kicker">Burzaco · Buenos Aires</p>
+      <h1>Lencería que se siente <em>como vos</em></h1>
+      <p class="lead">Conjuntos, bikinis y ropa interior elegidos con cariño. Armá tu pedido y coordinamos todo por WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#catalogo">Ver catálogo</a>
+        <a class="btn ghost" id="heroWa" href="#" target="_blank" rel="noopener">Escribinos</a>
+      </div>
+      <p class="hero-note">✦ Entregas sin costo en Estación Burzaco</p>
+    </div>
+    <div class="hero-art" id="heroArt" aria-hidden="false">
+      <figure class="float f-main" data-depth="14"><img src="img/conjunto-encaje-fucsia.webp" width="560" height="640" alt="Conjunto de encaje fucsia con aro, sobre tela blanca" fetchpriority="high"></figure>
+      <figure class="float f-left" data-depth="26"><img src="img/pilar-rosa.webp" width="300" height="400" alt="Bikini Pilar rosa de tiras" ></figure>
+      <figure class="float f-right" data-depth="22"><img src="img/conjunto-leopardo.webp" width="300" height="400" alt="Conjunto animal print con moños"></figure>
+      <span class="sparkle s1">✦</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track"><span>Lencería</span><span>✦</span><span>Bikinis</span><span>✦</span><span>Pijamas</span><span>✦</span><span>Ropa interior</span><span>✦</span><span>Envíos</span><span>✦</span>
+    <span>Lencería</span><span>✦</span><span>Bikinis</span><span>✦</span><span>Pijamas</span><span>✦</span><span>Ropa interior</span><span>✦</span><span>Envíos</span><span>✦</span></div>
+  </div>
+
+  <!-- DESTACADO -->
+  <section class="feature" id="destacado">
+    <div class="feature-photo reveal"><img id="featImg" src="img/pilar-grupo.webp" width="560" height="740" alt="Bikini Pilar en rosa, blanco y oliva" loading="lazy"></div>
+    <div class="feature-copy reveal">
+      <p class="kicker">Lo más pedido</p>
+      <h2>Bikini <em>Pilar</em></h2>
+      <p>Tiras para atar, tela suave y tres colores para elegir. Disponible en talles del 1 al 4.</p>
+      <div class="swatches" id="featSwatches" role="group" aria-label="Elegí un color"></div>
+      <p class="price" id="featPrice"></p>
+      <button class="btn primary" id="featBtn">Elegir talle y color</button>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="promo" id="promo">
+    <div class="promo-in reveal">
+      <img class="pr-photo p1" src="img/promo-pilar.webp" width="280" height="280" alt="Bikini Pilar en rosa, blanco y oliva" loading="lazy">
+      <div class="promo-copy">
+        <p class="kicker light">Promo bikinis</p>
+        <h2>2 por <em id="promoPrice">$ 20.000</em></h2>
+        <p>Elegí una de cada modelo y llevate las dos. Cada una $ 15.000 si llevás una sola.</p>
+        <a class="btn primary" href="#catalogo" data-filter="Bikinis">Elegir mis bikinis</a>
+      </div>
+      <img class="pr-photo p2" src="img/promo-emma.webp" width="280" height="280" alt="Bikini Emma texturada en negro, azul y blanco" loading="lazy">
+    </div>
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="catalog" id="catalogo">
+    <div class="sec-head reveal">
+      <p class="kicker">Catálogo</p>
+      <h2>Elegí lo que más te guste</h2>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="Categorías"></div>
+    <div class="grid" id="grid"></div>
+    <p class="catalog-note reveal">¿No ves tu talle o color? Escribinos y te contamos qué tenemos.</p>
+  </section>
+
+  <!-- CÓMO COMPRAR -->
+  <section class="steps" id="como">
+    <div class="sec-head reveal"><p class="kicker">Cómo comprar</p><h2>Simple, en tres pasos</h2></div>
+    <ol class="steps-grid">
+      <li class="reveal"><span class="num">1</span><h3>Elegí</h3><p>Mirá el catálogo, tocá lo que te guste y sumalo a tu pedido con tu talle y color.</p></li>
+      <li class="reveal"><span class="num">2</span><h3>Mandá tu pedido</h3><p>Se arma un mensaje listo y se abre en WhatsApp. Solo tocás enviar.</p></li>
+      <li class="reveal"><span class="num">3</span><h3>Recibilo</h3><p>Coordinamos por chat: retiro sin costo en Estación Burzaco o envío a domicilio.</p></li>
+    </ol>
+  </section>
+
+  <!-- ENVÍOS -->
+  <section class="ship" id="envios">
+    <div class="ship-copy reveal">
+      <p class="kicker">Envíos</p>
+      <h2>Te lo llevamos <em>fácil</em></h2>
+      <ul class="ship-list">
+        <li><strong>Entregas sin costo</strong><span>en Estación Burzaco.</span></li>
+        <li><strong>Envíos a domicilio</strong><span>por motomensajería. Consultá el costo para tu zona.</span></li>
+      </ul>
+      <a class="btn primary" id="shipWa" href="#" target="_blank" rel="noopener">Consultar envío</a>
+    </div>
+    <div class="map reveal">
+      <iframe title="Mapa de Estación Burzaco" loading="lazy" referrerpolicy="no-referrer-when-downgrade" id="mapFrame"></iframe>
+      <a class="btn ghost small" id="mapLink" href="#" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="contact-card reveal">
+      <img src="img/logo.webp" width="96" height="96" alt="Emma's" loading="lazy">
+      <h2>Hablemos</h2>
+      <p>Consultanos talles, colores y precios. Respondemos por WhatsApp e Instagram.</p>
+      <div class="cta-row center">
+        <a class="btn primary" id="contactWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn ghost light" id="contactIg" href="#" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© <span id="year"></span> Emma's · Burzaco, Buenos Aires · <a id="footTel" href="#">tel</a> · <a id="footIg" href="#" target="_blank" rel="noopener">@emmaintimos_</a></p>
+  <p class="credit">Web hecha por <a href="https://vigolowebstudio.com" target="_blank" rel="noopener">Vigolo Web Studio</a></p>
+</footer>
+
+<a class="wa-fab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.600Zm5.800-7.900c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700 6.400 6.400 0 0 0 1.400 3.400 14.700 14.700 0 0 0 5.600 4.900c2.100.9 2.900.9 3.900.8a3.300 3.300 0 0 0 2.200-1.600 2.700 2.700 0 0 0 .2-1.600c-.1-.1-.3-.2-.6-.4Z"/></svg>
+</a>
+
+<!-- Modal de producto -->
+<dialog class="pmodal" id="pmodal" aria-labelledby="pmTitle">
+  <button class="x" id="pmClose" aria-label="Cerrar">×</button>
+  <div class="pm-gallery" id="pmGallery"></div>
+  <div class="pm-dots" id="pmDots"></div>
+  <div class="pm-info">
+    <h3 id="pmTitle"></h3>
+    <p class="pm-price" id="pmPrice"></p>
+    <p class="pm-desc" id="pmDesc"></p>
+    <div id="pmColorsWrap" hidden><p class="lbl">Color: <b id="pmColorName"></b></p><div class="swatches" id="pmColors"></div></div>
+    <div id="pmSizesWrap" hidden><p class="lbl">Talle</p><div class="sizes" id="pmSizes"></div></div>
+    <p class="pm-hint" id="pmHint" hidden></p>
+    <button class="btn primary block" id="pmAdd">Agregar a mi pedido</button>
+  </div>
+</dialog>
+
+<!-- Carrito -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Mi pedido" aria-hidden="true">
+  <div class="drawer-head"><h3>Mi pedido</h3><button class="x" id="closeCart" aria-label="Cerrar pedido">×</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <form class="drawer-foot" id="orderForm" hidden>
+    <div class="total-row"><span>Total estimado</span><strong id="cartTotal"></strong></div>
+    <p class="mini" id="cartNote"></p>
+    <label>Tu nombre<input name="nombre" required autocomplete="name" placeholder="Nombre y apellido"></label>
+    <fieldset>
+      <legend>Entrega</legend>
+      <label class="radio"><input type="radio" name="entrega" value="Retiro sin costo en Estación Burzaco" checked> Retiro en Estación Burzaco (sin costo)</label>
+      <label class="radio"><input type="radio" name="entrega" value="Envío a domicilio por motomensajería"> Envío a domicilio (consultar costo)</label>
+    </fieldset>
+    <label id="dirWrap" hidden>Dirección y localidad<input name="direccion" autocomplete="street-address" placeholder="Calle, número, localidad"></label>
+    <label>Aclaraciones (opcional)<textarea name="notas" rows="2" placeholder="Colores alternativos, horario, etc."></textarea></label>
+    <button class="btn primary block" type="submit">Enviar pedido por WhatsApp</button>
+  </form>
+</aside>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
