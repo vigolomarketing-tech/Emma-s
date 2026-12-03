@@ -117,10 +117,15 @@ const CONFIG = {
     {
       id: "pijama-vichy",
       categoria: "Pijamas",
-      nombre: "Pijama vichy con moños",
-      descripcion: "Musculosa y short en vichy rojo con moñitos. Dulce y cómodo.",
-      precio: null,
-      fotos: ["img/pijama-vichy.webp"],
+      nombre: "Pijamita regulable de tiras",
+      descripcion: "Musculosa de tiras regulables con botones y short con cordón, en vichy con moñitos.",
+      precio: 23000,
+      talles: ["S", "M", "L"],
+      colores: [
+        { nombre: "Rojo", hex: "#d8283e", foto: "img/pijama-rojo.webp" },
+        { nombre: "Rosa", hex: "#f08cb0", foto: "img/pijama-rosa.webp" },
+      ],
+      fotos: ["img/pijama-detalle.webp"],
     },
     {
       id: "pinza-flor",

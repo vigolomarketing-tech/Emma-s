@@ -229,7 +229,9 @@ body.lock{overflow:hidden}
   .ship{grid-template-columns:1fr;border-radius:0 0 50% 50%/0 0 40px 40px}
   .ship-copy{margin:0}
   .pmodal[open]{display:block}
-  .pm-gallery{border-radius:0 0 32px 32px}
+  .pm-gallery{border-radius:0 0 32px 32px;aspect-ratio:auto;height:min(44vh,380px)}
+  .pm-info{padding:1.2rem 1.4rem 1.6rem}
+  .pm-info h3{font-size:2rem}
   .drawer{border-radius:0}
 }
 @media (max-width:520px){
