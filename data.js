@@ -34,7 +34,7 @@ const CONFIG = {
     domicilio: "Envíos a domicilio por motomensajería (consultar costo)",
   },
 
-  categorias: ["Bikinis", "Lencería", "Pijamas"],
+  categorias: ["Bikinis", "Lencería", "Pijamas", "Accesorios"],
 
   // precio: null => "Consultá precio" (como en su Instagram). PENDIENTE CLIENTE: precios y talles reales.
   // Promo de bikinis: 2 por $20.000 (se aplica en el pedido a pares de productos con promo2x).
@@ -121,6 +121,19 @@ const CONFIG = {
       descripcion: "Musculosa y short en vichy rojo con moñitos. Dulce y cómodo.",
       precio: null,
       fotos: ["img/pijama-vichy.webp"],
+    },
+    {
+      id: "pinza-flor",
+      categoria: "Accesorios",
+      nombre: "Pinza flor",
+      descripcion: "Pinza para el pelo con forma de flor. Hay modelos cristal, nácar y mármol.",
+      precio: 4500,
+      colores: [ // PENDIENTE CLIENTE: confirmar nombres de modelos y cuáles hay en stock
+        { nombre: "Cristal", hex: "#e8c6d6" },
+        { nombre: "Nácar", hex: "#f2e6a6" },
+        { nombre: "Mármol", hex: "#cdb9c9" },
+      ],
+      fotos: ["img/pinza-flor.webp"],
     },
   ],
 
